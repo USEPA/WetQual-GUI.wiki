@@ -27,6 +27,7 @@ Hardware and software requirements are explained below.
 ## 2.2	MATLAB Runtime installation
 1.	If MATLAB® 2017a or MATLAB® Compiler Runtime R2017a (9.2) is already installed on the computer, user can skip steps 2-5 below and move to GUI installation in section 2.3.
 2.	MATLAB® Compiler Runtime R2017a (9.2) is freely available on MATLAB® website (MATLAB Compiler). User needs to download MATLAB® Compiler Runtime R2017a (9.2) software. User has to make sure that downloaded file name is “MCR_R2017a_win64_installer.exe”. User needs to double click the file to start the installation. During the installation, if any warning or permission requests shows up, user should select “Yes” or “Accept” to continue the installation. After Matlab Runtime installer extracts necessary files (Figure 2.1), user needs to click Next button to continue installation (Figure 2.2).
+
  ![Matlab Runtime installer unzip dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_1.jpg)
 
           Figure 2.1
