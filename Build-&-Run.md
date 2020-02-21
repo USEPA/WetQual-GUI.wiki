@@ -1,14 +1,18 @@
-# Section 2: 	Installing the GUI
+# Section 2:  Installing the GUI
 
-## 2.1	Minimum System Requirements
+## 2.1 Minimum System Requirements
+
 Hardware and software requirements are explained below.
-### 2.1.1	Hardware requirement:
-•	Personal computer using a Pentium IV processor or higher, which runs at 2.0 GHz or faster
-•	4 GB RAM
-•	700 MB free space on the hard drive for installation (including example project folder). 
-•	Enough space on hard drive if MCS are going to be performed. For instance, 4 GB of additional free space on the hard drive is required in order to store the outputs of a run with 10,000 simulations for a 2-year run, to visualize the outputs and have a successful post-processing analyses. This is the most extreme case where user has observed data for all the constituents. This is just an example of the required space to provide the user with an insight into the space requirement for WetQual GUI run and analyses. 
 
-### 2.1.2	Software requirement:
+### 2.1.1 Hardware requirement
+
+• Personal computer using a Pentium IV processor or higher, which runs at 2.0 GHz or faster
+• 4 GB RAM
+• 700 MB free space on the hard drive for installation (including example project folder). 
+• Enough space on hard drive if MCS are going to be performed. For instance, 4 GB of additional free space on the hard drive is required in order to store the outputs of a run with 10,000 simulations for a 2-year run, to visualize the outputs and have a successful post-processing analyses. This is the most extreme case where user has observed data for all the constituents. This is just an example of the required space to provide the user with an insight into the space requirement for WetQual GUI run and analyses. 
+
+### 2.1.2 Software requirement:
+
 •	Windows operating system (Windows 7 or higher version).  
 •	Microsoft .NET Framework 4.5.2 or higher version.
 •	MATLAB® Compiler Runtime R2017a (9.2) (see section 2.2 for its installation).
