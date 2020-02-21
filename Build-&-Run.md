@@ -40,10 +40,10 @@ Hardware and software requirements are explained below.
 
          Figure 2.4
 
-4.  On the next window, when user clicks “install” button, MATLAB Runtime installation will start, which can take several minutes depending on the computer speed (Figure 2.5 and Figure 2.6). 
+4.  On the next window, when user clicks “install” button, MATLAB Runtime installation will start, which can take several minutes depending on the computer speed (Figure 2.5 and Figure 2.6).
 
  ![Matlab Runtime installer process dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_5.jpg)
- 
+
           Figure 2.5
 
  ![Matlab Runtime installer confirmation dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_6.jpg)
