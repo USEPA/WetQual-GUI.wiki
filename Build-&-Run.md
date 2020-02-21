@@ -8,19 +8,20 @@ Hardware and software requirements are explained below.
 
 • Personal computer using a Pentium IV processor or higher, which runs at 2.0 GHz or faster
 • 4 GB RAM
-• 700 MB free space on the hard drive for installation (including example project folder). 
-• Enough space on hard drive if MCS are going to be performed. For instance, 4 GB of additional free space on the hard drive is required in order to store the outputs of a run with 10,000 simulations for a 2-year run, to visualize the outputs and have a successful post-processing analyses. This is the most extreme case where user has observed data for all the constituents. This is just an example of the required space to provide the user with an insight into the space requirement for WetQual GUI run and analyses. 
+• 700 MB free space on the hard drive for installation (including example project folder).
+• Enough space on hard drive if MCS are going to be performed. For instance, 4 GB of additional free space on the hard drive is required in order to store the outputs of a run with 10,000 simulations for a 2-year run, to visualize the outputs and have a successful post-processing analyses. This is the most extreme case where user has observed data for all the constituents. This is just an example of the required space to provide the user with an insight into the space requirement for WetQual GUI run and analyses.
 
-### 2.1.2 Software requirement:
+### 2.1.2 Software requirement
 
-•	Windows operating system (Windows 7 or higher version).  
-•	Microsoft .NET Framework 4.5.2 or higher version.
-•	MATLAB® Compiler Runtime R2017a (9.2) (see section 2.2 for its installation).
+• Windows operating system (Windows 7 or higher version).  
+• Microsoft .NET Framework 4.5.2 or higher version.
+• MATLAB® Compiler Runtime R2017a (9.2) (see section 2.2 for its installation).
 (Only needed for the Stochastic Model. If user will not run any stochastic simulations, then there is no need to install this.)
- 
-## 2.2	MATLAB Runtime installation
-1.	If MATLAB® 2017a or MATLAB® Compiler Runtime R2017a (9.2) is already installed on the computer, user can skip steps 2-5 below and move to GUI installation in section 2.3.
-2.	MATLAB® Compiler Runtime R2017a (9.2) is freely available on MATLAB® website (MATLAB Compiler). User needs to download MATLAB® Compiler Runtime R2017a (9.2) software. User has to make sure that downloaded file name is “MCR_R2017a_win64_installer.exe”. User needs to double click the file to start the installation. During the installation, if any warning or permission requests shows up, user should select “Yes” or “Accept” to continue the installation. After Matlab Runtime installer extracts necessary files (Figure 2.1), user needs to click Next button to continue installation (Figure 2.2).
+
+## 2.2 MATLAB Runtime installation
+
+1. If MATLAB® 2017a or MATLAB® Compiler Runtime R2017a (9.2) is already installed on the computer, user can skip steps 2-5 below and move to GUI installation in section 2.3.
+2. MATLAB® Compiler Runtime R2017a (9.2) is freely available on MATLAB® website (MATLAB Compiler). User needs to download MATLAB® Compiler Runtime R2017a (9.2) software. User has to make sure that downloaded file name is “MCR_R2017a_win64_installer.exe”. User needs to double click the file to start the installation. During the installation, if any warning or permission requests shows up, user should select “Yes” or “Accept” to continue the installation. After Matlab Runtime installer extracts necessary files (Figure 2.1), user needs to click Next button to continue installation (Figure 2.2).
 
  ![Matlab Runtime installer unzip dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_1.jpg)
 
@@ -29,17 +30,17 @@ Hardware and software requirements are explained below.
 
           Figure 2.2
 
-3.	On the next window, user will be asked for MATLAB Runtime installation folder location. It is advised to keep the default folder (Figure 2.3). The license agreement that will appear on the next screen must be accepted to be able to install MATLAB® Compiler Runtime (Figure 2.4).
- 
+3. On the next window, user will be asked for MATLAB Runtime installation folder location. It is advised to keep the default folder (Figure 2.3). The license agreement that will appear on the next screen must be accepted to be able to install MATLAB® Compiler Runtime (Figure 2.4).
+
 ![Matlab Runtime installer folder selection dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_3.jpg)
 
          Figure 2.3
 
  ![Matlab Runtime installer License Agreement dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_4.jpg)
-         
+
          Figure 2.4
 
-4.	 On the next window, when user clicks “install” button, MATLAB Runtime installation will start, which can take several minutes depending on the computer speed (Figure 2.5 and Figure 2.6). 
+4.  On the next window, when user clicks “install” button, MATLAB Runtime installation will start, which can take several minutes depending on the computer speed (Figure 2.5 and Figure 2.6). 
 
  ![Matlab Runtime installer process dialog box](https://github.com/USEPA/WetQual-GUI/blob/master/Wiki_IMG/Figure_2_5.jpg)
  
